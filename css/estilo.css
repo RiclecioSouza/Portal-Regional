@@ -1013,12 +1013,8 @@ a {
         margin-top: 26px;
     }
 
-    .cultura-conteudo > p:not(.etiqueta) {
-        font-size: 12px;
-    }
-
     .cultura-assinatura {
-        left: 70%;
+        left: 80%;
     }
 
     .linha-roteiro {
