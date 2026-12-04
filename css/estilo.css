@@ -110,9 +110,9 @@ a {
     position: absolute;
     inset: 0;
     z-index: -2;
-    background: linear-gradient(90deg, #06262ba8,
-        #082b2e2b 64%, #0821261a),
-        linear-gradient(0deg, #0620236e, transparent 42%);
+    background: linear-gradient(90deg, #000000c7,
+        #0205056c 64%, #00020265),
+        linear-gradient(0deg, #030808af, transparent 42%);
 
 }
 
@@ -121,8 +121,8 @@ a {
     inset: 0;
     z-index: -1;
     background: 
-    linear-gradient(90, transparent 33.2%, #ffffff2e 33.3%,
-     transparent 33.45%, transparent 66.6%, #ffffff26 66.7%,
+    linear-gradient(90, transparent 33.2%, #7978782e 33.3%,
+     transparent 33.45%, transparent 66.6%, #1f1e1e26 66.7%,
       transparent 66.85%);
     pointer-events: none;
 }
@@ -163,7 +163,8 @@ a {
     max-width: 370px;
     font-size: 15px;
     line-height: 1.65;
-    color: #ffffffd4;
+    color: #ffff;
+    text-shadow: 0px 8px 10px #0000008e;
 }
 
 .botao-contorno {
