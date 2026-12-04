@@ -110,9 +110,9 @@ a {
     position: absolute;
     inset: 0;
     z-index: -2;
-    background: linear-gradient(90deg, #000000c7,
+    background: linear-gradient(90deg, #000000b6,
         #0205056c 64%, #00020265),
-        linear-gradient(0deg, #030808af, transparent 42%);
+        linear-gradient(0deg, #03080896, transparent 42%);
 
 }
 
