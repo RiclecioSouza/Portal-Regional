@@ -838,22 +838,34 @@ a {
 .rodape-informacoes {
     display: flex;
     align-items: center;
-    justify-content: flex-end;
+    justify-content: space-between;
     flex-wrap: wrap;
     gap: 18px;
 }
 
-.rodape-informacoes p,
-.rodape-informacoes a {
+.foot {
+    display: flex;
+    flex-direction: column;
     color: #657477;
     font-size: 13px;
 }
 
-.rodape-informacoes a {
+.foot p > a:hover {
+    color: var(--laranja);
+}
+
+.links {
+    margin-top: 10px;
+}
+
+.links a{
+    margin-right: 12px;
+    color: #657477;
+    font-size: 13px;
     transition: color .2s ease;
 }
 
-.rodape-informacoes a:hover {
+.links a:hover {
     color: var(--verde);
 }
 
@@ -867,6 +879,7 @@ a {
     border-radius: 50%;
     color: var(--verde) !important;
     font-size: 17px !important;
+    transition: background .3s ease-in;
 }
 
 .voltar-topo:hover {
