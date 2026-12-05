@@ -231,10 +231,6 @@ a {
     transition: transform .2s;
 }
 
-.miniatura:hover {
-    transform: translateY(-4px);
-}
-
 .miniatura-um {
     background-image: url(../imagens/Rio_Sao_Francisco_Caninde_do_Sao_Francisco.jpg);
 }
@@ -310,21 +306,12 @@ a {
     transition: transform .25s ease, border-color .25s;
 }
 
-.card-tour:hover {
-    transform: translateY(-6px);
-    border-color: #70c7bb;
-}
-
 .card-foto {
     position: absolute;
     inset: 0 0 0;
     background-size: cover;
     background-position: center;
     transition: transform .5s ease;
-}
-
-.card-tour:hover .card-foto {
-    transform: scale(1.04);
 }
 
 .card-tour::after {
@@ -443,10 +430,6 @@ a {
     background-size: cover;
     background-position: center;
     transition: transform 0.3s;
-}
-
-.experiencia:hover {
-    transform: translateY(-5px);
 }
 
 .experiencia::before {
@@ -570,14 +553,6 @@ a {
 
 .cultura p > a:hover {
     color: var(--laranja);
-}
-
-.cultura-assinatura {
-    position: absolute;
-    right: 32px;
-    bottom: 28px;
-    font-size: 9px;
-    letter-spacing: 0.2em;
 }
 
 /* ==== SEÇÃO 4: GASTRONOMIA SERGIPANA ==== */
@@ -1055,5 +1030,33 @@ a {
     .rodape-informacoes {
         justify-content: flex-start;
         gap: 12px 16px;
+    }
+}
+
+/* ===== EFEITOS HOVER PARA DISPOSITIVOS COM MOUSE ===== */
+@media (hover: hover) and (pointer: fine) {
+    /* Navegação */
+    .navegacao a:hover {
+        color: var(--verde);
+    }
+
+    /* Miniaturas */
+    .miniatura:hover {
+        transform: translateY(-4px);
+    }
+
+    /* Cards de destinos */
+    .card-tour:hover {
+        transform: translateY(-6px);
+        border-color: #70c7bb;
+    }
+
+    .card-tour:hover .card-foto {
+        transform: scale(1.04);
+    }
+
+    /* Cards de experiências */
+    .experiencia:hover {
+        transform: translateY(-5px);
     }
 }
