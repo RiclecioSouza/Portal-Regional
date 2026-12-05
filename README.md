@@ -1,9 +1,8 @@
 # Sergipe | Portal Regional
-Guia de turismo e cultura regional.
+**Portal Regional — Sergipe** é um guia introdutório de turismo e cultura sergipana. Reúne destinos, patrimônio, festas populares, gastronomia e paisagens naturais em uma página responsiva, com referências a fontes institucionais.
 
-Projeto dedicada à apresentação do estado de Sergipe,
-com foco em sua diversidade cultural, patrimônio histórico, gastronomia,
-festas populares e destinos naturais.
+# Visualize o projeto
+**Acesse:** [Portal Regional](https://ricleciosouza.github.io/Portal-Regional/)
 
 ## Sobre o projeto
 O site apresenta Sergipe como destino turístico e cultural por meio de
